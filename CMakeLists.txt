@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.24 FATAL_ERROR)
 
+project(msvc-cmake-bug)
+
 add_library(mylib INTERFACE)
 target_sources(mylib
     INTERFACE FILE_SET HEADERS
