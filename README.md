@@ -32,7 +32,7 @@ Produces the following error:
 
 And while `mylib.hpp` is in the `include` directory (`C:/prj/msvc-cmake-bug/include/mylib.hpp`), there obviously is no file `C:/prj/msvc-cmake-bug/include/C:/prj/msvc-cmake-bug/mylib.hpp`
 
-This project is successfully configured with multiple versions of Kitware's vanilla CMake on multiple operating systems. It only fails with the CMake shipped with Visual Studio 2026.
+This project is successfully configured with multiple versions of Kitware's vanilla CMake on multiple operating systems, including Windows, including the CMake version shipped with Visual Studio 2022. It only fails with the version shipped with Visual Studio 2026.
 
 Failing on CMake versions:
 
