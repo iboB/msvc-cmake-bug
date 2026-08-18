@@ -1,5 +1,7 @@
 # MSVC CMake Bug
 
+*Tracked here: https://developercommunity.visualstudio.com/t/Visual-Studio-CMake-misresolves-target_s/11138715*
+
 The custom fork of CMake that is shipped with Visual Studio 2026 can't configure this project.
 
 In `target_sources` it fails to account for paths `BASE_DIR` in relative file paths. Instead it first constructs absolute paths relative to `SOURCE_DIR` and then complains that they can't be found.
